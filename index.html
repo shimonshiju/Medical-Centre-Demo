@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitalis Medical Centre | Expert Care. Human Connection.</title>
+  <meta name="description" content="Vitalis Medical Centre is a modern, patient-focused private medical clinic offering primary care, preventive checkups, and specialized healthcare consultations.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Emergency & Demo Notice Bar -->
+  <div class="emergency-bar" id="emergency-bar">
+    <div class="container emergency-container">
+      <div class="emergency-text">
+        <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+        <span><strong>Important Notice:</strong> For medical emergencies, please contact your local emergency services (e.g., 911 / 112 / 999). This website is NOT an emergency response service.</span>
+      </div>
+      <div class="demo-pill">
+        <i class="fa-solid fa-code" aria-hidden="true"></i> Demo Website
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header / Navbar -->
+  <header id="main-header" class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="brand-logo" aria-label="Vitalis Medical Centre Home">
+        <div class="logo-icon">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+        <div class="logo-text">
+          <span class="brand-name">VITALIS</span>
+          <span class="brand-sub">MEDICAL CENTRE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#specialties" class="nav-link">Specialties</a></li>
+          <li><a href="#facilities" class="nav-link">Facilities</a></li>
+          <li><a href="#doctors" class="nav-link">Doctors</a></li>
+          <li><a href="#faqs" class="nav-link">FAQs</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary nav-cta" data-open-modal="appointment-modal" id="nav-book-btn">
+          <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+          <span>Book Appointment</span>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <div class="mobile-nav-header">
+          <div class="brand-logo">
+            <div class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="logo-text">
+              <span class="brand-name">VITALIS</span>
+              <span class="brand-sub">MEDICAL CENTRE</span>
+            </div>
+          </div>
+          <button type="button" id="mobile-menu-close" class="close-btn" aria-label="Close Navigation Menu">&times;</button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#about" class="mobile-nav-link"><i class="fa-solid fa-hospital-user"></i> About Us</a></li>
+          <li><a href="#services" class="mobile-nav-link"><i class="fa-solid fa-stethoscope"></i> Services</a></li>
+          <li><a href="#specialties" class="mobile-nav-link"><i class="fa-solid fa-notes-medical"></i> Specialties</a></li>
+          <li><a href="#facilities" class="mobile-nav-link"><i class="fa-solid fa-building-user"></i> Facilities</a></li>
+          <li><a href="#doctors" class="mobile-nav-link"><i class="fa-solid fa-user-doctor"></i> Our Doctors</a></li>
+          <li><a href="#faqs" class="mobile-nav-link"><i class="fa-solid fa-circle-question"></i> FAQs</a></li>
+          <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-location-dot"></i> Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <button type="button" class="btn btn-primary btn-block" data-open-modal="appointment-modal">
+            <i class="fa-regular fa-calendar-check"></i> Book Appointment
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-backdrop"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <span>Patient-Centred Healthcare</span>
+          </div>
+          <h1 class="hero-title">Healthcare That <span class="text-highlight">Puts You First</span>.</h1>
+          <p class="hero-subtitle">
+            Compassionate consultations, modern diagnostic facilities, and personalized preventive care designed around every patient's unique health journey.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="appointment-modal">
+              <i class="fa-regular fa-calendar-check"></i>
+              <span>Book an Appointment</span>
+            </button>
+            <a href="#services" class="btn btn-outline btn-lg">
+              <span>Explore Our Services</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="hero-secondary-link">
+            <a href="#doctors" class="inline-link">
+              <i class="fa-solid fa-user-doctor"></i> Meet Our Experienced Doctors &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80" alt="Doctor consulting with a patient in a modern medical consultation room" class="hero-img" loading="eager" />
+            <div class="image-gradient-overlay"></div>
+
+            <!-- Floating Card 1 -->
+            <div class="floating-card float-top-left">
+              <div class="card-icon icon-teal">
+                <i class="fa-solid fa-user-doctor"></i>
+              </div>
+              <div class="card-info">
+                <span class="card-title">Experienced Care Team</span>
+                <span class="card-sub">Multi-Specialty Physicians</span>
+              </div>
+            </div>
+
+            <!-- Floating Card 2 -->
+            <div class="floating-card float-bottom-right">
+              <div class="card-icon icon-blue">
+                <i class="fa-solid fa-building-circle-check"></i>
+              </div>
+              <div class="card-info">
+                <span class="card-title">Modern Consultation Rooms</span>
+                <span class="card-sub">Private & Comfortable</span>
+              </div>
+            </div>
+
+            <!-- Floating Card 3 -->
+            <div class="floating-card float-center-right">
+              <div class="card-icon icon-accent">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
+              <div class="card-info">
+                <span class="card-title">Patient-Focused Approach</span>
+                <span class="card-sub">Clear & Empathetic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST INDICATORS SECTION -->
+    <section id="trust-bar" class="trust-section">
+      <div class="container">
+        <div class="trust-grid reveal">
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="trust-content">
+              <span class="trust-number">10+ Years</span>
+              <span class="trust-label">Combined Clinical Experience</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-stethoscope"></i></div>
+            <div class="trust-content">
+              <span class="trust-number">Multi-Specialty</span>
+              <span class="trust-label">Comprehensive Primary Care</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-microscope"></i></div>
+            <div class="trust-content">
+              <span class="trust-number">Modern Facilities</span>
+              <span class="trust-label">Integrated Diagnostic Guidance</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><i class="fa-solid fa-hand-holding-hand"></i></div>
+            <div class="trust-content">
+              <span class="trust-number">Patient-First</span>
+              <span class="trust-label">Clear Communication & Follow-up</span>
+            </div>
+          </div>
+        </div>
+        <p class="trust-disclaimer">* Demonstration showcase metrics representing clinic capabilities and standards.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT CLINIC SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-image-frame">
+              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=80" alt="Modern clinic reception area" class="about-img" loading="lazy" />
+              <div class="experience-badge">
+                <span class="badge-num">100%</span>
+                <span class="badge-txt">Dedicated Patient Focus</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="section-tag">
+              <i class="fa-solid fa-hospital-user"></i> About Vitalis
+            </div>
+            <h2 class="section-title">Modern Medicine, Delivered With Compassion.</h2>
+            <p class="section-lead">
+              At Vitalis Medical Centre, we believe exceptional healthcare begins with deep listening and genuine human connection.
+            </p>
+            
+            <ul class="about-features-list">
+              <li>
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Patient-First Philosophy:</strong> Every consultation is conducted at an unhurried pace, respecting your concerns and preferences.
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Preventive Healthcare Focus:</strong> Proactive wellness evaluations to detect potential risks early and maintain long-term vitality.
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Evidence-Informed Care:</strong> Diagnosis and guidance backed by contemporary clinical guidelines and rigorous medical science.
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Comfortable Consultation Environment:</strong> Quiet, private spaces designed to make every visit restful and reassuring.
+                </div>
+              </li>
+              <li>
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <div>
+                  <strong>Clear Communication & Follow-Up:</strong> Straightforward explanations without complex jargon, coupled with structured follow-up plans.
+                </div>
+              </li>
+            </ul>
+
+            <div class="about-cta-group">
+              <button type="button" class="btn btn-secondary" data-open-modal="approach-modal">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Explore Our 5-Step Approach</span>
+              </button>
+              <button type="button" class="btn btn-outline" data-open-modal="appointment-modal">
+                <span>Book Consultation</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section services-section bg-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-stethoscope"></i> Our Medical Services
+          </div>
+          <h2 class="section-title">Comprehensive Care Under One Roof</h2>
+          <p class="section-subtitle">
+            From routine general consultations to specialized health checkups, our medical team offers high-standard outpatient care.
+          </p>
+        </div>
+
+        <div class="services-grid reveal">
+
+          <!-- Service 1 -->
+          <div class="service-card" data-service-id="general-consultation">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <h3 class="service-title">General Consultation</h3>
+            <p class="service-desc">
+              Comprehensive evaluation of acute symptoms, minor illnesses, routine health inquiries, and medical advice for everyday concerns.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="general-consultation">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" data-service-id="preventive-checkups">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3 class="service-title">Preventive Health Checkups</h3>
+            <p class="service-desc">
+              Structured wellness screenings, cardiovascular risk assessments, blood work reviews, and lifestyle recommendations.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="preventive-checkups">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" data-service-id="family-medicine">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-user-group"></i>
+            </div>
+            <h3 class="service-title">Family Medicine</h3>
+            <p class="service-desc">
+              Continuity of care for all family members, addressing multi-generational health needs, vaccinations, and chronic conditions.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="family-medicine">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" data-service-id="womens-health">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-person-dress"></i>
+            </div>
+            <h3 class="service-title">Women's Health</h3>
+            <p class="service-desc">
+              Empathetic consultations covering reproductive wellness, hormonal health, screening guidance, and nutritional advice.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="womens-health">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card" data-service-id="child-care">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-child-reaching"></i>
+            </div>
+            <h3 class="service-title">Child & Adolescent Care</h3>
+            <p class="service-desc">
+              Gentle developmental checkups, growth monitoring, immunizations, and advice for common childhood ailments.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="child-care">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card" data-service-id="diabetes-lifestyle">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="service-title">Diabetes & Lifestyle Care</h3>
+            <p class="service-desc">
+              Targeted management strategies for diabetes, hypertension, metabolic health, dietary planning, and lipid control.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="diabetes-lifestyle">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 7 -->
+          <div class="service-card" data-service-id="skin-wellness">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-spa"></i>
+            </div>
+            <h3 class="service-title">Skin & Wellness Consultation</h3>
+            <p class="service-desc">
+              Primary skin health assessments, guidance for minor dermatological concerns, allergic reactions, and preventive skin care.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="skin-wellness">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Service 8 -->
+          <div class="service-card" data-service-id="diagnostic-guidance">
+            <div class="service-icon-box">
+              <i class="fa-solid fa-x-ray"></i>
+            </div>
+            <h3 class="service-title">Diagnostic Guidance</h3>
+            <p class="service-desc">
+              Expert clinical interpretation of laboratory reports, radiology scans, and referral pathways to accredited diagnostic labs.
+            </p>
+            <button type="button" class="service-btn" data-action="learn-more-service" data-service="diagnostic-guidance">
+              <span>Learn More</span>
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALTIES SECTION -->
+    <section id="specialties" class="section specialties-section">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-notes-medical"></i> Clinical Specialties
+          </div>
+          <h2 class="section-title">Targeted Expertise for Your Well-being</h2>
+          <p class="section-subtitle">
+            Explore our specialized clinical focus areas. Click through the tabs below to view consultation topics and care philosophies.
+          </p>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="specialties-tabs-wrapper reveal">
+          <div class="tabs-nav" role="tablist" aria-label="Specialties Tabs">
+            <button type="button" class="tab-btn active" role="tab" id="tab-primary" aria-selected="true" aria-controls="panel-primary" data-tab="primary">
+              <i class="fa-solid fa-user-doctor"></i> Primary Care
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-women" aria-selected="false" aria-controls="panel-women" data-tab="women">
+              <i class="fa-solid fa-person-dress"></i> Women's Health
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-child" aria-selected="false" aria-controls="panel-child" data-tab="child">
+              <i class="fa-solid fa-child-reaching"></i> Child Care
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-lifestyle" aria-selected="false" aria-controls="panel-lifestyle" data-tab="lifestyle">
+              <i class="fa-solid fa-heart-circle-check"></i> Lifestyle Care
+            </button>
+            <button type="button" class="tab-btn" role="tab" id="tab-preventive" aria-selected="false" aria-controls="panel-preventive" data-tab="preventive">
+              <i class="fa-solid fa-shield-virus"></i> Preventive Care
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Tab Display Panel -->
+        <div id="specialties-panel-container" class="specialties-panel-container reveal">
+          <!-- Dynamically populated via script.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FACILITIES SECTION -->
+    <section id="facilities" class="section facilities-section bg-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-building-user"></i> Clinic Infrastructure
+          </div>
+          <h2 class="section-title">Designed for Comfort, Privacy & Hygiene</h2>
+          <p class="section-subtitle">
+            Our modern consultation environment prioritizes patient comfort, sterile cleanliness, and seamless digital record management.
+          </p>
+        </div>
+
+        <div class="facilities-grid reveal">
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-door-closed"></i></div>
+            <h3>Private Consultation Rooms</h3>
+            <p>Soundproofed, spacious consultation suites designed to safeguard patient privacy during detailed discussions.</p>
+          </div>
+
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+            <h3>Partnered Diagnostic Lab Access</h3>
+            <p>Fast-track sample collection and seamless integration with accredited laboratory reporting systems.</p>
+          </div>
+
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-couch"></i></div>
+            <h3>Serene Waiting Lounge</h3>
+            <p>A tranquil, low-stress environment with complimentary filtered water, Wi-Fi, and comfortable seating.</p>
+          </div>
+
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+            <h3>Digital Records System</h3>
+            <p>Encrypted electronic health record management allowing seamless follow-up visits and prescription clarity.</p>
+          </div>
+
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-wheelchair"></i></div>
+            <h3>Universal Accessibility</h3>
+            <p>Step-free entrance, wide doorways, accessible restrooms, and dedicated patient parking bays.</p>
+          </div>
+
+          <div class="facility-card">
+            <div class="facility-icon"><i class="fa-solid fa-pump-medical"></i></div>
+            <h3>Rigorous Hygiene Standards</h3>
+            <p>Continuous air filtration, medical-grade surface sanitization, and strict infection prevention protocols.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTORS SECTION -->
+    <section id="doctors" class="section doctors-section">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-user-doctor"></i> Care Team
+          </div>
+          <h2 class="section-title">Meet Our Care Team</h2>
+          <p class="section-subtitle">
+            Dedicated healthcare professionals committed to compassionate, patient-centred consultation.
+          </p>
+          <div class="demo-badge-inline">
+            <i class="fa-solid fa-circle-info"></i> Demo Profiles for Portfolio Presentation
+          </div>
+        </div>
+
+        <div class="doctors-grid reveal">
+
+          <!-- Doctor 1 -->
+          <div class="doctor-card" data-doctor-id="aarav-mehta">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Portrait of Dr. Aarav Mehta" class="doctor-img" loading="lazy" />
+              <div class="doctor-exp-tag">12+ Yrs Exp</div>
+            </div>
+            <div class="doctor-body">
+              <h3 class="doctor-name">Dr. Aarav Mehta</h3>
+              <div class="doctor-specialty">General Physician</div>
+              <div class="doctor-qual">MBBS, MD (Internal Medicine)</div>
+              <p class="doctor-bio">
+                Specializes in diagnostic evaluations, adult internal medicine, and complex symptom management.
+              </p>
+              <div class="doctor-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-action="view-doctor" data-doctor="aarav-mehta">
+                  View Profile
+                </button>
+                <button type="button" class="btn btn-sm btn-primary" data-action="book-doctor" data-doctor-name="Dr. Aarav Mehta" data-dept="General Consultation">
+                  Book Visit
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doctor 2 -->
+          <div class="doctor-card" data-doctor-id="ananya-rao">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1594824813566-7885a3977336?auto=format&fit=crop&w=800&q=80" alt="Portrait of Dr. Ananya Rao" class="doctor-img" loading="lazy" />
+              <div class="doctor-exp-tag">10+ Yrs Exp</div>
+            </div>
+            <div class="doctor-body">
+              <h3 class="doctor-name">Dr. Ananya Rao</h3>
+              <div class="doctor-specialty">Family Medicine Practitioner</div>
+              <div class="doctor-qual">MBBS, DNB (Family Medicine)</div>
+              <p class="doctor-bio">
+                Focused on multi-generational family care, preventive checkups, and holistic wellness guidance.
+              </p>
+              <div class="doctor-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-action="view-doctor" data-doctor="ananya-rao">
+                  View Profile
+                </button>
+                <button type="button" class="btn btn-sm btn-primary" data-action="book-doctor" data-doctor-name="Dr. Ananya Rao" data-dept="Family Medicine">
+                  Book Visit
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doctor 3 -->
+          <div class="doctor-card" data-doctor-id="rohan-kapoor">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80" alt="Portrait of Dr. Rohan Kapoor" class="doctor-img" loading="lazy" />
+              <div class="doctor-exp-tag">14+ Yrs Exp</div>
+            </div>
+            <div class="doctor-body">
+              <h3 class="doctor-name">Dr. Rohan Kapoor</h3>
+              <div class="doctor-specialty">Internal Medicine & Diabetes</div>
+              <div class="doctor-qual">MBBS, MD, Fellowship in Metabolic Care</div>
+              <p class="doctor-bio">
+                Expert in long-term diabetes management, hypertension control, and lifestyle modification counseling.
+              </p>
+              <div class="doctor-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-action="view-doctor" data-doctor="rohan-kapoor">
+                  View Profile
+                </button>
+                <button type="button" class="btn btn-sm btn-primary" data-action="book-doctor" data-doctor-name="Dr. Rohan Kapoor" data-dept="Lifestyle Care">
+                  Book Visit
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doctor 4 -->
+          <div class="doctor-card" data-doctor-id="maya-lin">
+            <div class="doctor-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Portrait of Dr. Maya Lin" class="doctor-img" loading="lazy" />
+              <div class="doctor-exp-tag">9+ Yrs Exp</div>
+            </div>
+            <div class="doctor-body">
+              <h3 class="doctor-name">Dr. Maya Lin</h3>
+              <div class="doctor-specialty">Women's & Preventive Health</div>
+              <div class="doctor-qual">MBBS, MPH, Preventive Health Specialist</div>
+              <p class="doctor-bio">
+                Passionate about women's wellness, nutritional consultation, and age-specific health screening plans.
+              </p>
+              <div class="doctor-actions">
+                <button type="button" class="btn btn-sm btn-outline" data-action="view-doctor" data-doctor="maya-lin">
+                  View Profile
+                </button>
+                <button type="button" class="btn btn-sm btn-primary" data-action="book-doctor" data-doctor-name="Dr. Maya Lin" data-dept="Women's Health">
+                  Book Visit
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS SECTION -->
+    <section id="faqs" class="section faqs-section bg-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-circle-question"></i> Help & Clarity
+          </div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Find clear answers regarding consultations, booking processes, and patient care policies.
+          </p>
+        </div>
+
+        <!-- FAQ Controls (Search & Filter) -->
+        <div class="faq-controls reveal">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="faq-search" class="form-input" placeholder="Search questions (e.g., consultation, tests, insurance)..." aria-label="Search FAQs">
+            <button type="button" id="faq-search-clear" class="clear-btn" aria-label="Clear Search" style="display: none;">&times;</button>
+          </div>
+          <div class="faq-filter-pills">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="booking">Booking</button>
+            <button type="button" class="filter-pill" data-filter="consultation">Consultations</button>
+            <button type="button" class="filter-pill" data-filter="general">General</button>
+          </div>
+        </div>
+
+        <div class="faq-accordion reveal" id="faq-accordion-list">
+
+          <div class="faq-item" data-category="booking">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I schedule a consultation at Vitalis Medical Centre?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can request an appointment using our online booking form on this website, or by contacting our reception desk directly by phone during operating hours. Online requests receive prompt confirmation from our reception team.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="consultation">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What should I bring to my first appointment?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Please bring a valid photo identification card, a list of current medications or supplements you are taking, relevant previous medical records or test reports, and your insurance card if applicable.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="general">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is Vitalis Medical Centre an emergency care facility?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>No. Vitalis Medical Centre is an outpatient medical clinic for planned consultations, preventive health checkups, and routine care. For acute life-threatening emergencies, chest pain, severe trauma, or stroke symptoms, please call your local emergency services (e.g., 911/112) or proceed to the nearest hospital emergency department immediately.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="consultation">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How are diagnostic test results and follow-ups managed?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>When lab or diagnostic tests are requested, our clinical team provides clear guidance on timelines. Once results are finalized, your consulting physician reviews them and arranges a follow-up review or digital consultation to explain findings in detail.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="general">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What hygiene and safety measures are observed in the clinic?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>We enforce strict clinical infection control protocols including HEPA air filtration in consultation rooms, medical-grade surface sterilization between patient visits, and hand hygiene stations located throughout the facility.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="booking">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I select a specific doctor for my consultation?</span>
+              <i class="fa-solid fa-plus faq-toggle-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Our appointment form allows you to select your preferred doctor or clinical department. If your preferred physician is unavailable at your chosen time, our team will suggest suitable alternative slots.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="faq-empty-state" class="faq-empty" style="display: none;">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <p>No questions matched your search criteria. Try a different term or contact our reception team.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+    <section id="appointment" class="section appointment-section">
+      <div class="container">
+        <div class="appointment-card-wrapper reveal">
+          <div class="appointment-header">
+            <div class="section-tag tag-light">
+              <i class="fa-regular fa-calendar-check"></i> Patient Booking
+            </div>
+            <h2 class="appointment-title">Request Your Consultation</h2>
+            <p class="appointment-subtitle">
+              Select your preferred department, doctor, and date. Our reception team will confirm your slot promptly.
+            </p>
+          </div>
+
+          <form id="inline-appointment-form" class="appointment-form" novalidate>
+            <div class="form-grid">
+
+              <!-- Patient Name -->
+              <div class="form-group">
+                <label for="app-name" class="form-label">Full Name <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-regular fa-user input-icon"></i>
+                  <input type="text" id="app-name" name="patientName" class="form-input" placeholder="e.g. Eleanor Vance" required />
+                </div>
+                <div class="field-error" id="err-app-name">Please enter your full name.</div>
+              </div>
+
+              <!-- Phone Number -->
+              <div class="form-group">
+                <label for="app-phone" class="form-label">Phone Number <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-solid fa-phone input-icon"></i>
+                  <input type="tel" id="app-phone" name="phone" class="form-input" placeholder="e.g. +1 (555) 019-2834" required />
+                </div>
+                <div class="field-error" id="err-app-phone">Please enter a valid contact phone number.</div>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="app-email" class="form-label">Email Address <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-regular fa-envelope input-icon"></i>
+                  <input type="email" id="app-email" name="email" class="form-input" placeholder="e.g. eleanor@example.com" required />
+                </div>
+                <div class="field-error" id="err-app-email">Please enter a valid email address.</div>
+              </div>
+
+              <!-- Preferred Date -->
+              <div class="form-group">
+                <label for="app-date" class="form-label">Preferred Date <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-regular fa-calendar input-icon"></i>
+                  <input type="date" id="app-date" name="date" class="form-input" required />
+                </div>
+                <div class="field-error" id="err-app-date">Please choose a date today or in the future.</div>
+              </div>
+
+              <!-- Preferred Time -->
+              <div class="form-group">
+                <label for="app-time" class="form-label">Preferred Time Slot <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-regular fa-clock input-icon"></i>
+                  <select id="app-time" name="time" class="form-select" required>
+                    <option value="">Select Time Slot</option>
+                    <option value="Morning (09:00 AM - 12:00 PM)">Morning (09:00 AM - 12:00 PM)</option>
+                    <option value="Afternoon (12:00 PM - 04:00 PM)">Afternoon (12:00 PM - 04:00 PM)</option>
+                    <option value="Evening (04:00 PM - 07:00 PM)">Evening (04:00 PM - 07:00 PM)</option>
+                  </select>
+                </div>
+                <div class="field-error" id="err-app-time">Please select a time slot.</div>
+              </div>
+
+              <!-- Department -->
+              <div class="form-group">
+                <label for="app-department" class="form-label">Clinical Department <span class="req">*</span></label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-solid fa-notes-medical input-icon"></i>
+                  <select id="app-department" name="department" class="form-select" required>
+                    <option value="">Select Department</option>
+                    <option value="General Consultation">General Consultation</option>
+                    <option value="Preventive Care">Preventive Health Care</option>
+                    <option value="Family Medicine">Family Medicine</option>
+                    <option value="Women's Health">Women's Health</option>
+                    <option value="Child Care">Child & Adolescent Care</option>
+                    <option value="Lifestyle Care">Diabetes & Lifestyle Care</option>
+                  </select>
+                </div>
+                <div class="field-error" id="err-app-department">Please select a department.</div>
+              </div>
+
+              <!-- Doctor Selection (Dynamic based on department) -->
+              <div class="form-group form-col-full">
+                <label for="app-doctor" class="form-label">Preferred Doctor (Optional)</label>
+                <div class="input-icon-wrapper">
+                  <i class="fa-solid fa-user-doctor input-icon"></i>
+                  <select id="app-doctor" name="doctor" class="form-select">
+                    <option value="Any Available Doctor">Any Available Doctor</option>
+                    <option value="Dr. Aarav Mehta">Dr. Aarav Mehta (General Physician)</option>
+                    <option value="Dr. Ananya Rao">Dr. Ananya Rao (Family Medicine)</option>
+                    <option value="Dr. Rohan Kapoor">Dr. Rohan Kapoor (Internal Medicine & Diabetes)</option>
+                    <option value="Dr. Maya Lin">Dr. Maya Lin (Women's & Preventive Health)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Reason for Visit -->
+              <div class="form-group form-col-full">
+                <label for="app-reason" class="form-label">Reason for Visit / Health Concern</label>
+                <textarea id="app-reason" name="reason" class="form-textarea" rows="3" placeholder="Briefly describe your symptoms or routine consultation goals..."></textarea>
+              </div>
+
+            </div>
+
+            <div class="form-footer">
+              <div class="demo-form-disclaimer">
+                <i class="fa-solid fa-shield"></i> Demo Form: Submissions generate a sample confirmation card without booking a real clinic slot.
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg btn-block-sm">
+                <i class="fa-regular fa-paper-plane"></i>
+                <span>Submit Appointment Request</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section bg-alt">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <div class="section-tag">
+            <i class="fa-solid fa-location-dot"></i> Visit & Contact
+          </div>
+          <h2 class="section-title">We Are Here For You</h2>
+          <p class="section-subtitle">
+            Reach out with questions or visit our modern clinic location in the heart of the medical district.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+
+          <!-- Contact Details Card -->
+          <div class="contact-info-card">
+            <h3>Vitalis Medical Centre</h3>
+            <p class="contact-lead">Providing patient-centred outpatient consultations and health assessments.</p>
+
+            <ul class="contact-details-list">
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <strong>Location Address</strong>
+                  <p>124 Healthcare Boulevard, Suite 300<br>Medical District, Cityville, NY 10021</p>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <strong>Reception Telephone</strong>
+                  <p>+1 (555) 019-2834 / +1 (555) 019-2835</p>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <strong>Email Inquiries</strong>
+                  <p>reception@vitalismedical-demo.org</p>
+                </div>
+              </li>
+              <li>
+                <div class="contact-icon"><i class="fa-regular fa-clock"></i></div>
+                <div>
+                  <strong>Operating Hours</strong>
+                  <p>Monday - Friday: 08:00 AM - 07:00 PM<br>Saturday: 09:00 AM - 03:00 PM<br>Sunday: Closed</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-parking-box">
+              <i class="fa-solid fa-square-parking"></i>
+              <span>Complimentary underground patient parking available on Level P2 with elevator access.</span>
+            </div>
+          </div>
+
+          <!-- General Enquiry Form -->
+          <div class="contact-form-card">
+            <h3>Send a General Enquiry</h3>
+            <p class="form-sub-txt">Have questions about services, health screening packages, or facilities?</p>
+
+            <form id="contact-enquiry-form" class="enquiry-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name <span class="req">*</span></label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. David Miller" required />
+                <div class="field-error" id="err-contact-name">Please enter your name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address <span class="req">*</span></label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. david@example.com" required />
+                <div class="field-error" id="err-contact-email">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-input" placeholder="e.g. General Inquiry / Service Packages" />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message <span class="req">*</span></label>
+                <textarea id="contact-message" class="form-textarea" rows="4" placeholder="How can our reception team assist you?" required></textarea>
+                <div class="field-error" id="err-contact-message">Please enter a message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-regular fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+
+        <!-- Column 1: Brand -->
+        <div class="footer-col footer-brand">
+          <a href="#home" class="brand-logo logo-light">
+            <div class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="logo-text">
+              <span class="brand-name">VITALIS</span>
+              <span class="brand-sub">MEDICAL CENTRE</span>
+            </div>
+          </a>
+          <p class="footer-tagline">"Expert Care. Human Connection."</p>
+          <p class="footer-desc">
+            A fictional private medical clinic showcase constructed for web portfolio demonstration. Delivering modern, patient-first outpatient consultations.
+          </p>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Our Clinic</a></li>
+            <li><a href="#services">Medical Services</a></li>
+            <li><a href="#specialties">Specialties</a></li>
+            <li><a href="#doctors">Meet Our Doctors</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services -->
+        <div class="footer-col">
+          <h4 class="footer-title">Clinical Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">General Consultations</a></li>
+            <li><a href="#services">Preventive Checkups</a></li>
+            <li><a href="#services">Family Medicine</a></li>
+            <li><a href="#services">Women's Health</a></li>
+            <li><a href="#services">Child Care</a></li>
+            <li><a href="#services">Lifestyle & Diabetes</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Hours & Emergency Notice -->
+        <div class="footer-col">
+          <h4 class="footer-title">Clinic Hours & Notice</h4>
+          <p class="footer-hours">
+            <strong>Mon - Fri:</strong> 08:00 AM - 07:00 PM<br>
+            <strong>Sat:</strong> 09:00 AM - 03:00 PM<br>
+            <strong>Sun:</strong> Closed
+          </p>
+          <div class="footer-emergency-notice">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <span><strong>Emergency Notice:</strong> This website is not an emergency medical service. Call local emergency numbers in critical situations.</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Vitalis Medical Centre. Fictional Demo Website for Portfolio Purposes.</p>
+        <p class="footer-demo-tag"><i class="fa-solid fa-shield-halved"></i> No real doctor-patient relationship is established via this demo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING BUTTONS -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- MODALS SYSTEM -->
+
+  <!-- 1. APPOINTMENT MODAL -->
+  <div id="appointment-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-app-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-header-text">
+          <span class="modal-badge"><i class="fa-regular fa-calendar-check"></i> Patient Booking</span>
+          <h3 id="modal-app-title" class="modal-title">Book a Consultation</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="modal-appointment-form" class="appointment-form" novalidate>
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="m-app-name" class="form-label">Full Name <span class="req">*</span></label>
+              <input type="text" id="m-app-name" name="patientName" class="form-input" placeholder="e.g. Eleanor Vance" required />
+              <div class="field-error" id="err-m-app-name">Please enter your name.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="m-app-phone" class="form-label">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="m-app-phone" name="phone" class="form-input" placeholder="e.g. +1 (555) 019-2834" required />
+              <div class="field-error" id="err-m-app-phone">Please enter a valid phone number.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="m-app-email" class="form-label">Email Address <span class="req">*</span></label>
+              <input type="email" id="m-app-email" name="email" class="form-input" placeholder="e.g. eleanor@example.com" required />
+              <div class="field-error" id="err-m-app-email">Please enter a valid email.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="m-app-date" class="form-label">Preferred Date <span class="req">*</span></label>
+              <input type="date" id="m-app-date" name="date" class="form-input" required />
+              <div class="field-error" id="err-m-app-date">Please choose a valid future date.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="m-app-time" class="form-label">Preferred Time Slot <span class="req">*</span></label>
+              <select id="m-app-time" name="time" class="form-select" required>
+                <option value="">Select Time Slot</option>
+                <option value="Morning (09:00 AM - 12:00 PM)">Morning (09:00 AM - 12:00 PM)</option>
+                <option value="Afternoon (12:00 PM - 04:00 PM)">Afternoon (12:00 PM - 04:00 PM)</option>
+                <option value="Evening (04:00 PM - 07:00 PM)">Evening (04:00 PM - 07:00 PM)</option>
+              </select>
+              <div class="field-error" id="err-m-app-time">Please select a time slot.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="m-app-department" class="form-label">Department <span class="req">*</span></label>
+              <select id="m-app-department" name="department" class="form-select" required>
+                <option value="">Select Department</option>
+                <option value="General Consultation">General Consultation</option>
+                <option value="Preventive Care">Preventive Health Care</option>
+                <option value="Family Medicine">Family Medicine</option>
+                <option value="Women's Health">Women's Health</option>
+                <option value="Child Care">Child & Adolescent Care</option>
+                <option value="Lifestyle Care">Diabetes & Lifestyle Care</option>
+              </select>
+              <div class="field-error" id="err-m-app-department">Please select a department.</div>
+            </div>
+
+            <div class="form-group form-col-full">
+              <label for="m-app-doctor" class="form-label">Preferred Doctor (Optional)</label>
+              <select id="m-app-doctor" name="doctor" class="form-select">
+                <option value="Any Available Doctor">Any Available Doctor</option>
+                <option value="Dr. Aarav Mehta">Dr. Aarav Mehta (General Physician)</option>
+                <option value="Dr. Ananya Rao">Dr. Ananya Rao (Family Medicine)</option>
+                <option value="Dr. Rohan Kapoor">Dr. Rohan Kapoor (Internal Medicine & Diabetes)</option>
+                <option value="Dr. Maya Lin">Dr. Maya Lin (Women's & Preventive Health)</option>
+              </select>
+            </div>
+
+            <div class="form-group form-col-full">
+              <label for="m-app-reason" class="form-label">Reason for Consultation</label>
+              <textarea id="m-app-reason" name="reason" class="form-textarea" rows="2" placeholder="Brief details about your consultation purpose..."></textarea>
+            </div>
+
+          </div>
+
+          <div class="form-footer modal-footer-align">
+            <button type="button" class="btn btn-outline" data-close-modal>Cancel</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-regular fa-paper-plane"></i> Confirm Request
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. CONFIRMATION MODAL -->
+  <div id="confirmation-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="confirm-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-header header-success">
+        <div class="success-icon-badge">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div class="modal-header-text">
+          <h3 id="confirm-title" class="modal-title">Appointment Request Received</h3>
+          <p class="modal-sub">Thank you for submitting your booking details.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="confirm-summary-box">
+          <h4>Submitted Details Summary:</h4>
+          <ul id="confirm-details-list" class="confirm-details-list">
+            <!-- Dynamically populated via JS -->
+          </ul>
+        </div>
+
+        <div class="demo-disclaimer-card">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>Portfolio Demo Disclaimer:</strong>
+            <p>Your appointment request has been recorded as a demo submission. This website does not send appointments or patient data to a real medical clinic.</p>
+          </div>
+        </div>
+
+        <div class="confirmation-actions">
+          <a id="whatsapp-demo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Send Enquiry via WhatsApp</span>
+          </a>
+          <button type="button" class="btn btn-secondary" data-close-modal>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. DOCTOR PROFILE DETAIL MODAL -->
+  <div id="doctor-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="doc-modal-name">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="doc-modal-name" class="modal-title">Doctor Profile</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div id="doctor-modal-body" class="modal-body">
+        <!-- Dynamically populated via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. SERVICE DETAIL MODAL -->
+  <div id="service-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="srv-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="srv-modal-title" class="modal-title">Service Details</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div id="service-modal-body" class="modal-body">
+        <!-- Dynamically populated via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. OUR APPROACH MODAL -->
+  <div id="approach-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="approach-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge"><i class="fa-solid fa-notes-medical"></i> Our Clinical Ethos</span>
+          <h3 id="approach-title" class="modal-title">The 5-Step Vitalis Patient Journey</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="approach-intro">
+          We follow a structured 5-step consultation approach to ensure every patient receives compassionate, evidence-informed care without feeling rushed.
+        </p>
+
+        <div class="approach-steps-list">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Listen</h4>
+              <p>We begin every consultation by giving you dedicated time to share your symptoms, medical history, and personal concerns in a calm atmosphere.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Assess</h4>
+              <p>Thorough medical evaluation incorporating physical examination and targeted diagnostic guidance where clinically indicated.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Explain</h4>
+              <p>We break down medical findings into plain, clear language without complicated jargon, ensuring you fully understand your health state.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h4>Plan</h4>
+              <p>Collaborative care planning tailored to your lifestyle, incorporating preventive steps, appropriate therapy, or specialist guidance.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">5</div>
+            <div class="step-content">
+              <h4>Follow Up</h4>
+              <p>Ongoing check-ins and structured review appointments to monitor your recovery, adjust management, and support your long-term health.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="approach-footer">
+          <button type="button" class="btn btn-primary btn-block" data-open-modal="appointment-modal" data-close-current="approach-modal">
+            <i class="fa-regular fa-calendar-check"></i> Book a Consultation
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="./script.js" defer></script>
+</body>
+</html>
+
+
